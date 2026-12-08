@@ -441,7 +441,7 @@ select {
 .hero-media {
   position: absolute;
   inset: 0;
-  background-image: url('../assets/images/interior-ambient.jpg');
+  background-image: url('./interior-ambient.jpg');
   background-size: cover;
   background-position: center;
   transform: scale(1.03);
@@ -1050,7 +1050,7 @@ select {
 .why-section {
   position: relative;
   padding: 96px 0;
-  background-image: url('../assets/images/interior-booths.jpg');
+  background-image: url('./interior-booths.jpg');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;

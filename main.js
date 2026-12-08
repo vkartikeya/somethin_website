@@ -147,7 +147,7 @@
      ------------------------------------------------------------------------ */
   const MENU_DATA = {
     tandoor: {
-      image: './assets/images/dish-kebab-skillet.jpg',
+      image: './dish-kebab-skillet.jpg',
       alt: 'Steaming assorted tandoor kebab and tikka platter in a cast-iron skillet',
       tag: "Chef's Flame",
       title: 'Sizzling Cast-Iron Kebab Platters',
@@ -191,7 +191,7 @@
       ]
     },
     mains: {
-      image: './assets/images/dish-curry-bowl.jpg',
+      image: './dish-curry-bowl.jpg',
       alt: 'Rich North Indian kofta and kadai curry in hammered bowl',
       tag: 'Slow-Simmered',
       title: 'Heritage North Indian Handis',
@@ -235,7 +235,7 @@
       ]
     },
     oriental: {
-      image: './assets/images/dish-sizzler.jpg',
+      image: './dish-sizzler.jpg',
       alt: 'Chinese sizzler platter with sesame chilli bites and noodles',
       tag: 'Wok & Skillet',
       title: 'Fiery Sizzlers & Skillet Pastas',
@@ -274,7 +274,7 @@
       ]
     },
     cafe: {
-      image: './assets/images/dish-pasta-mocktails.jpg',
+      image: './dish-pasta-mocktails.jpg',
       alt: 'Skillet pasta served with two chilled colorful mocktails',
       tag: 'Cafe & Parlour',
       title: 'Mocktails, Boba & Gadbad Ice Cream',
